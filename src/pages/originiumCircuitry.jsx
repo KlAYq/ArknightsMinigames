@@ -621,8 +621,16 @@ function OriginiumCircuitry() {
       <Confetti active={showVictoryControls} />
       <div className="circuitry-panel">
         <h1 className="title">Originium Circuitry Module</h1>
-        <p className="subtitle">Click components to the board to repair it</p>
-
+        <p className="subtitle">
+          <span>Move components to the board to repair it</span>
+          <span className="subtitle-tooltip-wrapper" tabIndex={0}>
+            <span className="subtitle-tooltip-icon" aria-label="How to play">?</span>
+            <span className="subtitle-tooltip-box" role="tooltip">
+              - Each <text style={{ color: "yellow" }}> row </text> and <text style={{ color: "yellow" }}> column </text>  number represents the exact number of boxes that need to be filled. <br />
+              - Satisfy all row and column requirements to complete the puzzle.
+            </span>
+          </span>
+        </p>
         <div className="game-layout">
 
           {/* Left: Instructions Card */}
