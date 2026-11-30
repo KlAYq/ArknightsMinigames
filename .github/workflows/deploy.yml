@@ -5,7 +5,7 @@ on:
     branch: ["main"]
   workflow_dispatch:
   
-permission:
+permissions:
   contents: read
   pages: write
   id-token: write
